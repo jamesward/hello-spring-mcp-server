@@ -1,6 +1,7 @@
 {
   "enabledMcpjsonServers": [
     "javadocs",
-    "skills"
+    "skills",
+    "heroku-ops"
   ]
 }
